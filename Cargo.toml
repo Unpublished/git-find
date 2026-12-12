@@ -25,7 +25,7 @@ slog = { version = "2", features = [
 ] }
 slog-async = "2"
 slog-term = "2"
-walkdir = "2"
+walkdir = "3"
 gtmpl = "0.7"
 gtmpl_derive = "0.5"
 gtmpl_value = "0.5"
